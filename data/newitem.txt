@@ -1,0 +1,1 @@
+<li><label><input type="checkbox" id="SameID" name="SameID"><a target="_blank" href="link-go-here">New Item</a></label></li>
